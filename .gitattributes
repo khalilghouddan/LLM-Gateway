@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
+
+
+
+#gitAttributeRule
+#Auto detect text files and perform LF normalization
+#from linux or mac or windows it does not matter
 * text=auto
